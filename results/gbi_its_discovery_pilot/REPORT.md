@@ -1,5 +1,9 @@
 # GBI ITS-discovery pilot — capability A on real plant WGS
 
+> **Corrected, December 2026.** The fungal genus tables in this report are the host
+> plant's own ribosomal DNA, not fungi. The *Alternaria* result stands. See
+> [CORRECTION.md](CORRECTION.md) before using anything below.
+
 **Date:** 2026-06-21  ·  **Branch:** `claude/targeted-search-gbi-scan`
 **Status:** pilot (n=2), method validated; see limits below.
 

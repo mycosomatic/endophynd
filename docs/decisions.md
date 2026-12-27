@@ -253,3 +253,17 @@
 - Tests: +9 across the four (recovery_ok yes/no; absent/error patterns + missing-local integration; SRA fastq-dump command; background prevalence + end-to-end). Full suite **95 passed**.
 - Remaining open review item: (#5) minor cruft (hard-coded email in `fetch_fungal_markers.py`, unused `*.sig`).
 - Status: Accepted (#1–#4 done).
+
+### 2026-12-27 — D33: the D30 pilot's genus tables are host plant ribosomal DNA
+
+- Re-ran both pilot runs from the public reads. All 85 re-checkable fungal calls
+  match a complete plant ribosomal unit at least as well as any fungus; most lie in
+  the conserved 18S or 28S.
+- Cause: `ITSx --partial 50` passes conserved 18S on as `ITS1`, and a Fungi-only
+  reference can only answer with a fungus. The D30 claim that removing the 5.8S
+  prevents plant sequence matching a fungal ITS is withdrawn. The host filter D23
+  required was never built.
+- Stands: the *Alternaria* presence/absence contrast, the baiting step, the
+  targeted search.
+- Supersedes the "method validated" wording of D30 to D32. Correction:
+  `results/gbi_its_discovery_pilot/CORRECTION.md`.
