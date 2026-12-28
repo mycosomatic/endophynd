@@ -62,7 +62,7 @@ terms (methyltransferase, pseudouridine, kinase, etc.). Cleaned seed file from
 The current script has the correct groups (`ITS_Ascomycota`, `ITS_Basidiomycota`,
 `ITS_Pleosporales`). When you have NCBI access, rebuild seeds:
 ```bash
-python scripts/build_rrna_seeds.py --email harte.singer@gmail.com
+python scripts/build_rrna_seeds.py --email your@email.com
 ```
 
 ### 2. ERR15383529 is confirmed Alternaria alternata WGS PE150 (NOT amplicon)
